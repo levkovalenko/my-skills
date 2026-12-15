@@ -1,0 +1,14 @@
+interface:
+  display_name: Инженерное ревью
+  short_description: Блокирующие дефекты, доказательства и риски
+  default_prompt: Проведи $review-engineering-change для этого MR и отдели блокирующие
+    замечания от рекомендаций.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,16 @@
+{
+  "name": "python",
+  "version": "0.1.0",
+  "description": "Контракты, FastAPI, БД, воркеры и проверка Python-кода.",
+  "author": {
+    "name": "levkovalenko"
+  },
+  "homepage": "https://github.com/levkovalenko/my-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Python и backend",
+    "shortDescription": "Контракты, FastAPI, БД, воркеры и проверка Python-кода.",
+    "developerName": "levkovalenko",
+    "category": "Developer Tools"
+  }
+}

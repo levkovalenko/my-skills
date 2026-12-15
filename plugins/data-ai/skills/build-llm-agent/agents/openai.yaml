@@ -1,0 +1,14 @@
+interface:
+  display_name: LLM-агенты и инструменты
+  short_description: Контракты, проверяемые ответы и оценка на данных
+  default_prompt: Используй $build-llm-agent и спроектируй проверяемое извлечение
+    данных из документов с оценкой качества.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

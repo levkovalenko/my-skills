@@ -1,0 +1,9 @@
+{
+  "name": "data-ai",
+  "version": "0.1.0",
+  "description": "Обработка таблиц, эксперименты и оценка LLM-систем.",
+  "author": {
+    "name": "levkovalenko"
+  },
+  "homepage": "https://github.com/levkovalenko/my-skills"
+}

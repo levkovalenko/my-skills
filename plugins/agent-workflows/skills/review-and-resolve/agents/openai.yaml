@@ -1,0 +1,14 @@
+interface:
+  display_name: Review and Resolve
+  short_description: Independently review artifacts and resolve real findings
+  default_prompt: Use $review-and-resolve to review this artifact against original
+    requirements and resolve validated findings.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

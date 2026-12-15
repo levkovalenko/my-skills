@@ -1,0 +1,14 @@
+interface:
+  display_name: Проектирование Python-кода
+  short_description: Функции, композиция и точные контракты типов
+  default_prompt: Примени $design-python-code и упрости интерфейс обработчика, сохранив
+    поведение и совместимость.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

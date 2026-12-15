@@ -1,0 +1,9 @@
+{
+  "name": "agent-workflows",
+  "version": "0.1.0",
+  "description": "Окружение агента, длинные задачи, проверка идей и работа с результатом.",
+  "author": {
+    "name": "levkovalenko"
+  },
+  "homepage": "https://github.com/levkovalenko/my-skills"
+}

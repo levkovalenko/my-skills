@@ -1,0 +1,9 @@
+{
+  "name": "python",
+  "version": "0.1.0",
+  "description": "Контракты, FastAPI, БД, воркеры и проверка Python-кода.",
+  "author": {
+    "name": "levkovalenko"
+  },
+  "homepage": "https://github.com/levkovalenko/my-skills"
+}

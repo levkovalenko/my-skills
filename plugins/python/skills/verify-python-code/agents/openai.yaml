@@ -1,0 +1,14 @@
+interface:
+  display_name: Тесты и инструменты Python
+  short_description: Риск, границы моков, uv, типизация и проверки CI
+  default_prompt: Примени $verify-python-code и проверь изменение, явно разделив тесты
+    с моками и системный прогон.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

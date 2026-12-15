@@ -1,0 +1,241 @@
+{
+  "version": "0.1.0",
+  "repository": "https://github.com/levkovalenko/my-skills",
+  "guidance": "AGENTS.md",
+  "plugins": [
+    {
+      "name": "engineering",
+      "title": "Инженерный процесс",
+      "path": "plugins/engineering",
+      "skills": [
+        {
+          "name": "plan-engineering-change",
+          "summary": "Выбрать архитектуру, спланировать миграцию и откат",
+          "path": "plugins/engineering/skills/plan-engineering-change",
+          "files": {
+            "SKILL.md": "56b18f0bc52924dd971aa7498ed731c50d3387ae9f08f8a271bef2774b23d358",
+            "agents/openai.yaml": "1c1249fa8d0925cf07da123c1005f42f2eb018da609c1480b0fb9900704ed39d",
+            "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+          }
+        },
+        {
+          "name": "implement-engineering-change",
+          "summary": "Исправить ошибку или реализовать фичу с проверкой",
+          "path": "plugins/engineering/skills/implement-engineering-change",
+          "files": {
+            "SKILL.md": "44377d491e64d39f1be883be42e9869c47b0458eb1af176972fe8f43d248c4db",
+            "agents/openai.yaml": "525d6055d924601f4b216e438d62e29f8c843b13a91ec465af023329cc6640d5",
+            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+          }
+        },
+        {
+          "name": "review-engineering-change",
+          "summary": "Провести ревью и выделить блокирующие замечания",
+          "path": "plugins/engineering/skills/review-engineering-change",
+          "files": {
+            "SKILL.md": "8ffae9bde70a9cbc5b2d12e58e774cea43d117f1ff5461999cbb5f3b810d6ece",
+            "agents/openai.yaml": "7e982f3955a0acb960661efb197f2d54b045e312af281fb1eadfbdc135558fe3",
+            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+          }
+        }
+      ]
+    },
+    {
+      "name": "python",
+      "title": "Python и backend",
+      "path": "plugins/python",
+      "skills": [
+        {
+          "name": "design-python-code",
+          "summary": "Упростить интерфейсы, типы и зависимости",
+          "path": "plugins/python/skills/design-python-code",
+          "files": {
+            "SKILL.md": "6317445922f06c0a747080a7bcb31872ca606b9b5f83e2f43d330337c55cb554",
+            "agents/openai.yaml": "f3f37dfe1ec6ce9bae7f7fb11168b850019908a0e9ddec25de92c77cf6d51aa3",
+            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+          }
+        },
+        {
+          "name": "build-python-api",
+          "summary": "Спроектировать API, CRUD и запросы к БД",
+          "path": "plugins/python/skills/build-python-api",
+          "files": {
+            "SKILL.md": "93357585deab61e38723c44373c983f7827b3b1cc4ed0b10d19c8d2c53956a5d",
+            "agents/openai.yaml": "876b5d572227e5d3a753895910f86fc1b5dd346815fbcb8fce6fc329d23e4776",
+            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+          }
+        },
+        {
+          "name": "orchestrate-python-work",
+          "summary": "Организовать работу очереди, повторы и восстановление",
+          "path": "plugins/python/skills/orchestrate-python-work",
+          "files": {
+            "SKILL.md": "7f9413a3bcebccc40089dede81edf12ed84183e58160d97b695b7276cffe9aba",
+            "agents/openai.yaml": "604c8db81857e88d10ebd2f3210772c33bb5b9e9083b7ca024144ccab5728961",
+            "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d"
+          }
+        },
+        {
+          "name": "verify-python-code",
+          "summary": "Подобрать тесты, границы моков, окружение и проверки CI",
+          "path": "plugins/python/skills/verify-python-code",
+          "files": {
+            "SKILL.md": "33fe19bfe5e5c2494b9b1c1bfb2d0302fc4af485532219e7ff07558123679b59",
+            "agents/openai.yaml": "a8dfd324b88cad482d0a75c604e0991a681e7fd1dcd8ccd396c7ef29167bb1fd",
+            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+          }
+        }
+      ]
+    },
+    {
+      "name": "data-ai",
+      "title": "Данные, ML и LLM",
+      "path": "plugins/data-ai",
+      "skills": [
+        {
+          "name": "transform-tabular-data",
+          "summary": "Проверить смысл метрик, соединения и векторизацию",
+          "path": "plugins/data-ai/skills/transform-tabular-data",
+          "files": {
+            "SKILL.md": "477585c676288266e9c5497b56e4b98ed21943ccb72a0933c9ae75d9d02f39a6",
+            "agents/openai.yaml": "cfa9d6db7f94b60632b84cee604309f14131007f1b1b148c7c048d971807dc90",
+            "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+          }
+        },
+        {
+          "name": "build-ml-experiment",
+          "summary": "Проверить разбиение данных, обучение и воспроизводимость",
+          "path": "plugins/data-ai/skills/build-ml-experiment",
+          "files": {
+            "SKILL.md": "4a94e0f8a93a1f7b7f99f1e786f2cc3ced57f7c06fbad0f53108997b5af29531",
+            "agents/openai.yaml": "fd5a7ebbf6660d81fd980019402344686a3543db9b8693d8f13a79081dd4b6f2",
+            "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+          }
+        },
+        {
+          "name": "build-llm-agent",
+          "summary": "Спроектировать инструменты агента и проверить его ответы",
+          "path": "plugins/data-ai/skills/build-llm-agent",
+          "files": {
+            "SKILL.md": "1bab914ea0721c31925a1efe505b26631c602aa0afb55bd2abae5df3f5552c83",
+            "agents/openai.yaml": "e5ebe59d934508a8a673488c738ba5be98d1f9abc1d23fe586b20d4e16f7ebe6",
+            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+          }
+        }
+      ]
+    },
+    {
+      "name": "agent-workflows",
+      "title": "Работа с агентами",
+      "path": "plugins/agent-workflows",
+      "skills": [
+        {
+          "name": "configure-agent-workspace",
+          "summary": "Подготовить окружение и инструменты агента",
+          "path": "plugins/agent-workflows/skills/configure-agent-workspace",
+          "files": {
+            "SKILL.md": "cdc2139ae50bf14d8738be713295952c9810dba3e1948dde321417295f00ffd8",
+            "agents/openai.yaml": "8c6e888cf0392165f0d82576a45f8dac65159f0f7a5931aa082f9630dee8ef0e",
+            "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+            "references/runtime.md": "7505acb313f42ae7ed9ecc8710ee6f0f374f3990bddd0c7dd540bc9323a37bc4"
+          }
+        },
+        {
+          "name": "coordinate-long-task",
+          "summary": "Вести длинную задачу по этапам с сохранением состояния",
+          "path": "plugins/agent-workflows/skills/coordinate-long-task",
+          "files": {
+            "SKILL.md": "f4fb1e1e11f3769b54cbe9c2ec2412126a2b88e51c1984d371320f12268dec27",
+            "agents/openai.yaml": "6c27ecfd4951976bd31f4d7ac09ae7b2deb6d4ea2b81eb0e67c62192a62a7d4d",
+            "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+            "references/protocol.md": "30ee99bce70b049207ef44707b4ee13ee5e9393557be72365a137e58632760bf"
+          }
+        },
+        {
+          "name": "validate-with-spikes",
+          "summary": "Проверить рискованное допущение небольшим экспериментом",
+          "path": "plugins/agent-workflows/skills/validate-with-spikes",
+          "files": {
+            "SKILL.md": "8ca9706a5b998ee73f7dbc7955eb79782dc3c65f48a50687d45ed2928e601695",
+            "agents/openai.yaml": "46838fa13d54cb983d3dce08a031a42bc1b4a8f6ebd7944b7e2e91fd8741b807",
+            "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+            "references/evidence.md": "b12ccda4293b9cb7bb3543c227be72b777155f6739abe85aa86ac48da285125d"
+          }
+        },
+        {
+          "name": "review-and-resolve",
+          "summary": "Проверить результат и устранить подтверждённые проблемы",
+          "path": "plugins/agent-workflows/skills/review-and-resolve",
+          "files": {
+            "SKILL.md": "1212a249225a26a9d350dd3662faabdc02174fb1c5694b52966c39481dd539a9",
+            "agents/openai.yaml": "ab950e0b1757ef69f13d4add69a76b5a5d509f54c808a0b1a0829c3352c4ea44",
+            "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+            "references/findings.md": "b9104cec130621677cc9898cc3d8cc29431111fd3486f92c712e501f18a0fb03"
+          }
+        },
+        {
+          "name": "learn-from-session",
+          "summary": "Превратить ошибки сессии в проверяемое улучшение процесса",
+          "path": "plugins/agent-workflows/skills/learn-from-session",
+          "files": {
+            "SKILL.md": "4db64e49e234b9ae19fd86d1f68ffa4ef355ce28975df752fc3228f7c0f37212",
+            "agents/openai.yaml": "776c32e26c518c8e805515af15599a47479290e8fb8997fdcf060eddd7d5202a",
+            "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+            "references/evaluation.md": "0f77cef456beb5c71677e587f594221d1c33036074feb67ff50c5a0e47cfbc80"
+          }
+        },
+        {
+          "name": "run-personal-workflow",
+          "summary": "Выполнить личный сценарий с явными границами действий",
+          "path": "plugins/agent-workflows/skills/run-personal-workflow",
+          "files": {
+            "SKILL.md": "1711a88bd0d108b3dbc520703b046e3b55ba96c1b3882334d256ba1b7231a1b2",
+            "agents/openai.yaml": "0b57163f7c59500be720172e66681733dfb0f549d9d4ef70414c4d6f059a9441",
+            "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+            "references/routine.md": "4b90a5260454b5d039e49fb52c2dca8153244ae4a22d52e9a83491d3258b9481"
+          }
+        }
+      ]
+    },
+    {
+      "name": "engineering-alt",
+      "title": "Альтернативные процессы",
+      "path": "plugins/engineering-alt",
+      "skills": [
+        {
+          "name": "plan-complex-change",
+          "summary": "Сравнить варианты сложного изменения и риски",
+          "path": "plugins/engineering-alt/skills/plan-complex-change",
+          "files": {
+            "SKILL.md": "eb63d0bc5d282b969687bfb81e208b3f03ed704dad954f793afa51962e9ad733",
+            "agents/openai.yaml": "9637e6a235217fd5f4c63c87372b99b082cf3fe2f1c4188a6534e62ef012997f",
+            "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+            "references/research.md": "1bd5af8c737837b44360af0f985688e17368f00a11085d903190ad5ed9f3c3e4"
+          }
+        },
+        {
+          "name": "implement-verified-change",
+          "summary": "Воспроизвести проблему, внести правку и доказать результат",
+          "path": "plugins/engineering-alt/skills/implement-verified-change",
+          "files": {
+            "SKILL.md": "e2c76eff528cb1ef7f0a2173a1063939e877c52e7e3a4928634225acc4da1bbd",
+            "agents/openai.yaml": "7214403be01eb59ecc046c88110739c5b376dd4677639c6ab044c0c698d6897a",
+            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+            "references/research.md": "6011cfbeaaf815e7a8bacac94d1df29df59d53ddce3288d3871f9ff083241e4f"
+          }
+        },
+        {
+          "name": "review-change",
+          "summary": "Проверить изменение по требованиям и наблюдаемому поведению",
+          "path": "plugins/engineering-alt/skills/review-change",
+          "files": {
+            "SKILL.md": "ca5b7cea30d6046dcb7bbcec4bc48642ad5dbc43a7d2ac4a116b152951b81456",
+            "agents/openai.yaml": "ca6057a803b4379c9585f6561a86c7c9e0c2ce794fd39faaac9085450b8deba6",
+            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+            "references/research.md": "a535e80f48c317ca73fda195768b9de293cc58c2aa957b7ea874f3f3d10f13c6"
+          }
+        }
+      ]
+    }
+  ]
+}

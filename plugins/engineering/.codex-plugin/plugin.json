@@ -1,0 +1,16 @@
+{
+  "name": "engineering",
+  "version": "0.1.0",
+  "description": "Планирование, реализация и ревью изменений.",
+  "author": {
+    "name": "levkovalenko"
+  },
+  "homepage": "https://github.com/levkovalenko/my-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Инженерный процесс",
+    "shortDescription": "Планирование, реализация и ревью изменений.",
+    "developerName": "levkovalenko",
+    "category": "Developer Tools"
+  }
+}

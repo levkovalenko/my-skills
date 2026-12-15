@@ -1,0 +1,14 @@
+interface:
+  display_name: Python API и доступ к данным
+  short_description: FastAPI, границы CRUD, транзакции и лёгкий статус
+  default_prompt: С помощью $build-python-api добавь получение статуса расчёта без
+    загрузки результатов.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

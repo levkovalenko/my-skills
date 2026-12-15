@@ -1,0 +1,14 @@
+interface:
+  display_name: План инженерного изменения
+  short_description: Границы системы, варианты и проверяемые этапы
+  default_prompt: Примени $plan-engineering-change и составь план миграции с проверкой
+    совместимости и откатом. Код пока не меняй.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

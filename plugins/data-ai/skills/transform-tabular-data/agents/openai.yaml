@@ -1,0 +1,14 @@
+interface:
+  display_name: Таблицы и признаки
+  short_description: Смысл метрики, векторизация и корректные join
+  default_prompt: С помощью $transform-tabular-data проверь долю по клиентам и исправь
+    потерю строк при объединении.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

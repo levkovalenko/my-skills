@@ -1,0 +1,14 @@
+# Evidence and limits
+
+Use these sources to explain/evaluate the process, not as runtime instructions. The assembled workflow has not itself undergone a controlled evaluation. Benchmarks, model versions, and task types limit transfer to a team or codebase.
+
+- **Agentless** (Xia et al., 2024), https://arxiv.org/abs/2407.01489. A fixed localization/repair/validation pipeline was competitive on repository bug fixing. Its ablation improved resolution from 27% to 32% when reproduction tests were added to regression-test selection. Support focused localization, small patches, and executable reproductions; do not infer universal superiority over current agents.
+- **SWE-agent** (Yang et al., NeurIPS 2024), https://arxiv.org/abs/2405.15793. Tool-interface ablations support compact navigation/editing, informative concise feedback, and syntax guardrails. This does not establish benefits for custom comment tags in every function.
+- **Evaluating AGENTS.md** (Gloaguen et al., 2026, v3 September 29), https://arxiv.org/html/2602.11988v3. Generated context files increased average cost by 20% and 23% on SWE-bench Lite and CTXbench, without statistically significant success-rate improvement. Developer files outperformed generated ones but did not significantly outperform no context. Keep non-standard operational instructions and evaluate additions; this is not evidence that every context file is harmful.
+- **Reflexion** (Shinn et al., NeurIPS 2023), https://arxiv.org/abs/2303.11366. Task feedback and retained reflection improved several benchmark results without weight updates. Support concise records of observed failures and subsequent checks; no universal retry count follows.
+- **Revisit Self-Debugging with Self-Generated Tests for Code Generation** (Chen et al., ACL 2025), https://aclanthology.org/2025.acl-long.881/. Generated tests can bias feedback; intermediate runtime information can help. Ground expected outputs independently and inspect assumptions; generated tests are not inherently useless.
+- **Towards a Science of Scaling Agent Systems** (Kim et al., 2025 preprint), https://arxiv.org/abs/2512.08296. Coordination benefits varied with decomposability; sequential planning could deteriorate under multi-agent overhead. The domains were not a general coding benchmark. Treat selective delegation as a locally testable engineering hypothesis.
+
+## Evaluate the workflow
+
+Compare baseline and lean processes on the same representative tasks, model/version, environments, and compute budget. Use repeated trials and held-out acceptance checks with trusted expected results. Measure success, regressions, human review time, elapsed time, and total cost per accepted result. Add planning, markup, context, or reviewers one at a time to identify marginal effects. Separate pilot observations from statistically supported claims; an arbitrary sample size is not proof.

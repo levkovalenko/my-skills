@@ -1,0 +1,14 @@
+interface:
+  display_name: План сложного изменения
+  short_description: Выбирать архитектуру и составлять проверяемый план
+  default_prompt: 'Используй $plan-complex-change: предложи план и обоснуй существенные
+    решения.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

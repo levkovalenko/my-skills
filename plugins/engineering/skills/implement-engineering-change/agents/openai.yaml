@@ -1,0 +1,14 @@
+interface:
+  display_name: Реализация изменения
+  short_description: От воспроизведения проблемы до проверенного решения
+  default_prompt: Используй $implement-engineering-change для исправления ошибки,
+    добавь регрессионный тест и запусти проверки.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

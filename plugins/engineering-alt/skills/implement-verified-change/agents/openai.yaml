@@ -1,0 +1,14 @@
+interface:
+  display_name: Проверенная разработка
+  short_description: Вносить изменения и проверять результат по фактам
+  default_prompt: Используй $implement-verified-change для выполнения этой задачи
+    с проверкой поведения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

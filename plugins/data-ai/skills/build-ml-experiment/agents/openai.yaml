@@ -1,0 +1,14 @@
+interface:
+  display_name: ML-эксперименты
+  short_description: Выборки без утечек, артефакты и воспроизводимость
+  default_prompt: Используй $build-ml-experiment для проверки разбиения данных и воспроизводимого
+    сравнения моделей.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

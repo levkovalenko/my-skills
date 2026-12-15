@@ -1,0 +1,14 @@
+interface:
+  display_name: Run Personal Workflow
+  short_description: Execute bounded personal and recurring operations
+  default_prompt: Use $run-personal-workflow to set up or run this personal routine
+    with acceptance criteria.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Воркеры и оркестрация
+  short_description: Очереди, повторы, ресурсы и восстановление задач
+  default_prompt: Используй $orchestrate-python-work и проверь, что воркер безопасно
+    переживает повторную доставку и сбой при сохранении.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
