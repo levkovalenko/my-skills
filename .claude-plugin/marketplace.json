@@ -20,11 +20,6 @@
       "description": "Обработка таблиц, эксперименты и оценка LLM-систем."
     },
     {
-      "name": "agent-workflows",
-      "source": "./plugins/agent-workflows",
-      "description": "Окружение агента, длинные задачи, проверка идей и работа с результатом."
-    },
-    {
       "name": "engineering-alt",
       "source": "./plugins/engineering-alt",
       "description": "Другой набор для планирования, разработки и независимого ревью."

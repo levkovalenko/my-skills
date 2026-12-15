@@ -1,6 +1,6 @@
 # Lev · Agent Skills
 
-19 скиллов для разработки, анализа данных и работы с агентами. Каждый скилл можно прочитать, установить отдельно или забрать в составе одного из пяти пакетов.
+13 скиллов для разработки, анализа данных и работы с LLM. Каждый скилл можно прочитать, установить отдельно или забрать в составе одного из четырёх пакетов.
 
 [Каталог](#catalog) · [Скачать всё в ZIP](https://github.com/levkovalenko/my-skills/archive/refs/heads/master.zip) · [AGENTS.md](AGENTS.md) · [JSON для автоматизации](catalog.json)
 
@@ -50,7 +50,7 @@ python install.py --all --dest ./export/skills --agents-dir ./export
 
 Вторая команда показывает, какие папки скопируются для одного пакета и одного дополнительного скилла. Убери `--dry-run` для записи. Третья создаёт полный комплект в `export/`. Вместо `./export/skills` можно задать любой каталог скиллов. Повторный запуск пропускает совпадающие файлы и останавливается при конфликте до начала копирования. Для обновления изменённой версии выбери новую папку и сравни содержимое.
 
-**AGENTS.md подключается отдельно.** Для одного проекта положи файл в его корень, для личного профиля Codex — в `~/.codex/` или каталог `CODEX_HOME`. Если уже есть свои правила, объедини их вручную. Сам файл содержит основные предпочтения и выбор десяти профильных скиллов. Остальные девять доступны независимо.
+**AGENTS.md подключается отдельно.** Для одного проекта положи файл в его корень, для личного профиля Codex — в `~/.codex/` или каталог `CODEX_HOME`. Если уже есть свои правила, объедини их вручную. Сам файл содержит основные предпочтения и выбор десяти профильных скиллов. Три альтернативных скилла доступны отдельно.
 
 <a id="catalog"></a>
 ## Каталог
@@ -82,17 +82,6 @@ python install.py --all --dest ./export/skills --agents-dir ./export
 | [`transform-tabular-data`](plugins/data-ai/skills/transform-tabular-data/SKILL.md) | Проверить смысл метрик, соединения и векторизацию |
 | [`build-ml-experiment`](plugins/data-ai/skills/build-ml-experiment/SKILL.md) | Проверить разбиение данных, обучение и воспроизводимость |
 | [`build-llm-agent`](plugins/data-ai/skills/build-llm-agent/SKILL.md) | Спроектировать инструменты агента и проверить его ответы |
-
-### Работа с агентами · `agent-workflows`
-
-| Скилл | Задача |
-|---|---|
-| [`configure-agent-workspace`](plugins/agent-workflows/skills/configure-agent-workspace/SKILL.md) | Подготовить окружение и инструменты агента |
-| [`coordinate-long-task`](plugins/agent-workflows/skills/coordinate-long-task/SKILL.md) | Вести длинную задачу по этапам с сохранением состояния |
-| [`validate-with-spikes`](plugins/agent-workflows/skills/validate-with-spikes/SKILL.md) | Проверить рискованное допущение небольшим экспериментом |
-| [`review-and-resolve`](plugins/agent-workflows/skills/review-and-resolve/SKILL.md) | Проверить результат и устранить подтверждённые проблемы |
-| [`learn-from-session`](plugins/agent-workflows/skills/learn-from-session/SKILL.md) | Превратить ошибки сессии в проверяемое улучшение процесса |
-| [`run-personal-workflow`](plugins/agent-workflows/skills/run-personal-workflow/SKILL.md) | Выполнить личный сценарий с явными границами действий |
 
 ### Альтернативные процессы · `engineering-alt`
 
