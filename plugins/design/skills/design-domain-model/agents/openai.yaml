@@ -1,0 +1,13 @@
+interface:
+  display_name: Доменная модель
+  short_description: DDD, язык предметной области, инварианты и агрегаты
+  default_prompt: Примени $design-domain-model. На одном примере и контрпримере выдели контексты, границу согласованности и владельца каждого правила.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

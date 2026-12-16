@@ -8,14 +8,17 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 PLUGIN_VERSIONS = {
+    "design": "0.1.0",
     "engineering": "0.2.0",
     "python": "0.2.0",
     "data-ai": "0.2.0",
     "engineering-alt": "0.1.0",
 }
 EXAMPLES = {
+    "design-domain-model": ("test_package.py", "Готовность пакета данных"),
+    "design-service-boundaries": ("releases/test_release.py", "Публикация модели из двух входов"),
     "plan-engineering-change": ("timeout_migration.py", "Граница отката миграции"),
     "implement-engineering-change": ("elapsed.py", "Таймаут дольше суток"),
     "review-engineering-change": ("join_count.py", "Два JOIN и неверный COUNT"),
@@ -32,6 +35,14 @@ URL = f"https://github.com/{OWNER}/my-skills"
 MARKET = "lev-skills"
 
 GROUPS = {
+    "design": (
+        "Проектирование",
+        "DDD, предметная модель, границы сервисов и прикладные сценарии.",
+        {
+            "design-domain-model": "Выделить контексты, агрегаты, инварианты и доменные правила",
+            "design-service-boundaries": "Разделить прикладные сервисы, API, воркеры и адаптеры",
+        },
+    ),
     "engineering": (
         "Инженерный процесс",
         "Планирование, реализация и ревью изменений.",

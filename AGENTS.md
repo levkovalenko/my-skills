@@ -28,6 +28,7 @@
 
 Используй доступные скиллы по смыслу задачи. Подключай только нужные подробности. Если скилл недоступен, руководствуйся правилами выше.
 
+- Для предметного моделирования и инвариантов используй `design-domain-model`. Для границ сервисов, портов и транзакций — `design-service-boundaries`. Оба доступны в отдельном плагине `design`.
 - План — `plan-engineering-change`. Реализация — `implement-engineering-change`. Ревью — `review-engineering-change`.
 - Python и типы — `design-python-code`. API и БД — `build-python-api`. Тесты и окружение — `verify-python-code`.
 - Воркеры — `orchestrate-python-work`. Таблицы — `transform-tabular-data`. ML — `build-ml-experiment`. LLM — `build-llm-agent`.

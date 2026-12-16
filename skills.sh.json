@@ -1,6 +1,7 @@
 {
   "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
   "paths": [
+    "./plugins/design/skills",
     "./plugins/engineering/skills",
     "./plugins/python/skills",
     "./plugins/data-ai/skills",

@@ -5,6 +5,11 @@
   },
   "plugins": [
     {
+      "name": "design",
+      "source": "./plugins/design",
+      "description": "DDD, предметная модель, границы сервисов и прикладные сценарии."
+    },
+    {
       "name": "engineering",
       "source": "./plugins/engineering",
       "description": "Планирование, реализация и ревью изменений."

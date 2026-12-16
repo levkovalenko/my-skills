@@ -1,0 +1,16 @@
+{
+  "name": "design",
+  "version": "0.1.0",
+  "description": "DDD, предметная модель, границы сервисов и прикладные сценарии.",
+  "author": {
+    "name": "levkovalenko"
+  },
+  "homepage": "https://github.com/levkovalenko/my-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Проектирование",
+    "shortDescription": "DDD, предметная модель, границы сервисов и прикладные сценарии.",
+    "developerName": "levkovalenko",
+    "category": "Developer Tools"
+  }
+}

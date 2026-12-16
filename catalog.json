@@ -1,8 +1,49 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "repository": "https://github.com/levkovalenko/my-skills",
   "guidance": "AGENTS.md",
   "plugins": [
+    {
+      "name": "design",
+      "title": "Проектирование",
+      "version": "0.1.0",
+      "path": "plugins/design",
+      "skills": [
+        {
+          "name": "design-domain-model",
+          "summary": "Выделить контексты, агрегаты, инварианты и доменные правила",
+          "path": "plugins/design/skills/design-domain-model",
+          "files": {
+            "SKILL.md": "bdee97ab414df9bdb390498c70e9ef5ed4c99c79142ec89d5b25e9d8fba3919d",
+            "agents/openai.yaml": "fb72bad0b4c3f896dd8f09200c83d598b1a0841fc34da966b6190bb8df1a131d",
+            "assets/icon.svg": "5018c863a1bce046bc5ded0085511017a11cadba86a1f44864d5eaaacb452b6f",
+            "examples/package.py": "2564372ffb283469e86e15b63aff90113c4ab543de210cda701e6d170b5f08d2",
+            "examples/test_package.py": "4a0afc71a1b7bea2b38018237db782933495a53f1319d3e82de8754e83d7001f",
+            "references/contexts.md": "56fcfb4b1bc091d14de496b78e65ae1d9cc1c0a4d53b6bf2656866b297886543"
+          },
+          "example": "examples/test_package.py"
+        },
+        {
+          "name": "design-service-boundaries",
+          "summary": "Разделить прикладные сервисы, API, воркеры и адаптеры",
+          "path": "plugins/design/skills/design-service-boundaries",
+          "files": {
+            "SKILL.md": "c862473647cf79195309ca8aab5de2f31eeb046a95e69588447650a702b9c0b5",
+            "agents/openai.yaml": "9f9c2d82e7c4e821614444204e053c7719293d7619ac4637319c69b9d188ba09",
+            "assets/icon.svg": "c18d2ebecfe9d5146c1c584b244819a71daf747f275080447cf2e3153eba4773",
+            "examples/releases/application/__init__.py": "05c4459a7e3e431940cea799f41f26b4719c448d79e61173f2751b58dc075e56",
+            "examples/releases/application/ports.py": "9e8e61b6d0dbeb8fd91c55be767fa55e2203900c7030c1e6607ed38bce836447",
+            "examples/releases/application/services.py": "0118d6957ab1e1504766e9259e89f81ddaa292f5f48b25ff49da5da3773de1fc",
+            "examples/releases/domain.py": "ce41435cfca88deb85a6ac452bd4130979c1f22c8417f6b7243c6d3bf68d8577",
+            "examples/releases/entrypoints.py": "bae770e8200c7b495417480b61f94ac368922a232161194ae2f94ed4de5ffa9e",
+            "examples/releases/infrastructure.py": "f414f501a7075caf6f677b77fabf4d3e00be6548463741d74a7a7e9861522694",
+            "examples/releases/test_release.py": "17b32865ad8f7c6f27f56fa12433d8898240bc4f70e673d8d4d009d402a34b4f",
+            "references/layouts.md": "45b891061a31824097bd34c6cbe10b76aa4e48f7e088985b547abbea42b563f2"
+          },
+          "example": "examples/releases/test_release.py"
+        }
+      ]
+    },
     {
       "name": "engineering",
       "title": "Инженерный процесс",

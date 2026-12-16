@@ -1,0 +1,13 @@
+interface:
+  display_name: Границы сервисов
+  short_description: Сценарии, порты, адаптеры и границы транзакций
+  default_prompt: Примени $design-service-boundaries. Проследи один сценарий, покажи границы сервисов и владельца каждого правила. Обоснуй минимальные изменения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
