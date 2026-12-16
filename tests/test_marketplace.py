@@ -48,7 +48,7 @@ class MarketplaceTests(unittest.TestCase):
             for client in ("claude", "codex"):
                 manifest = read(f"{plugin['path']}/.{client}-plugin/plugin.json")
                 self.assertEqual(manifest["name"], plugin["name"])
-                self.assertEqual(manifest["version"], read("catalog.json")["version"])
+                self.assertEqual(manifest["version"], plugin["version"])
                 self.assertTrue((ROOT / plugin["path"] / manifest.get("skills", "./skills/")).is_dir())
 
     def test_local_links(self):
@@ -56,6 +56,30 @@ class MarketplaceTests(unittest.TestCase):
             for link in re.findall(r"\]\(([^ )]+)\)", md.read_text(encoding="utf-8")):
                 if not link.startswith(("http:", "https:", "#")):
                     self.assertTrue((md.parent / link.split("#")[0]).exists(), (md, link))
+
+    def test_examples_are_linked_and_portable(self):
+        for plugin in self.catalog:
+            if plugin["name"] not in {"python", "data-ai", "engineering"}:
+                continue
+            for skill in plugin["skills"]:
+                with self.subTest(skill=skill["name"]):
+                    root = ROOT / skill["path"]
+                    entry = skill["example"]
+                    self.assertIn(entry, skill["files"])
+                    self.assertIn(f"]({entry})", (root / "SKILL.md").read_text(encoding="utf-8"))
+                    for path in skill["files"]:
+                        if path.endswith(".py"):
+                            compile((root / path).read_bytes(), path, "exec")
+
+    def test_single_export_can_run_on_its_own(self):
+        self.invoke("design-python-code", "--dest", "local")
+        pricing = self.work / "local/design-python-code/examples/pricing"
+        result = subprocess.run(
+            [sys.executable, "-B", str(pricing / "test_quote.py")],
+            cwd=self.work, text=True, capture_output=True,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("OK", result.stderr)
 
     def test_export_and_repeat(self):
         args = ["--all", "--dest", "out/skills", "--agents-dir", "out"]

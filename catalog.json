@@ -1,11 +1,12 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "repository": "https://github.com/levkovalenko/my-skills",
   "guidance": "AGENTS.md",
   "plugins": [
     {
       "name": "engineering",
       "title": "Инженерный процесс",
+      "version": "0.2.0",
       "path": "plugins/engineering",
       "skills": [
         {
@@ -13,36 +14,43 @@
           "summary": "Выбрать архитектуру, спланировать миграцию и откат",
           "path": "plugins/engineering/skills/plan-engineering-change",
           "files": {
-            "SKILL.md": "56b18f0bc52924dd971aa7498ed731c50d3387ae9f08f8a271bef2774b23d358",
+            "SKILL.md": "97e9b369508e9a19cf3a1f6345d98d3e5f5feca8936b72b9f8b861d72171f668",
             "agents/openai.yaml": "1c1249fa8d0925cf07da123c1005f42f2eb018da609c1480b0fb9900704ed39d",
-            "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
-          }
+            "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+            "examples/timeout_migration.py": "7d836b7deefcc234b452b63e0606c645bd06382d62c4b0c95accfe99566a6f51"
+          },
+          "example": "examples/timeout_migration.py"
         },
         {
           "name": "implement-engineering-change",
           "summary": "Исправить ошибку или реализовать фичу с проверкой",
           "path": "plugins/engineering/skills/implement-engineering-change",
           "files": {
-            "SKILL.md": "44377d491e64d39f1be883be42e9869c47b0458eb1af176972fe8f43d248c4db",
+            "SKILL.md": "952a436234ce8679b1fdaa4b3a7fb2169e925781ce7eb654bc563376caefbfe5",
             "agents/openai.yaml": "525d6055d924601f4b216e438d62e29f8c843b13a91ec465af023329cc6640d5",
-            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
-          }
+            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+            "examples/elapsed.py": "f80ba746bdbceb3b0d09cad16041b7c5eca82a455cdacea9c58dd73d2fe50e6d"
+          },
+          "example": "examples/elapsed.py"
         },
         {
           "name": "review-engineering-change",
           "summary": "Провести ревью и выделить блокирующие замечания",
           "path": "plugins/engineering/skills/review-engineering-change",
           "files": {
-            "SKILL.md": "8ffae9bde70a9cbc5b2d12e58e774cea43d117f1ff5461999cbb5f3b810d6ece",
+            "SKILL.md": "e63fb9c626cd76eb4fa98da64445c8eaba0114f1341342dc5fc93e955abd19df",
             "agents/openai.yaml": "7e982f3955a0acb960661efb197f2d54b045e312af281fb1eadfbdc135558fe3",
-            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
-          }
+            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+            "examples/join_count.py": "28c589cf0dc8914cc5359732681aaf2afc6e96cb09ce49161011354af9bda8fd"
+          },
+          "example": "examples/join_count.py"
         }
       ]
     },
     {
       "name": "python",
       "title": "Python и backend",
+      "version": "0.2.0",
       "path": "plugins/python",
       "skills": [
         {
@@ -50,46 +58,57 @@
           "summary": "Упростить интерфейсы, типы и зависимости",
           "path": "plugins/python/skills/design-python-code",
           "files": {
-            "SKILL.md": "6317445922f06c0a747080a7bcb31872ca606b9b5f83e2f43d330337c55cb554",
+            "SKILL.md": "ba206d30ea903d9fa93596b8e927d854e4582a778fdbdbd68b875cf4a9313481",
             "agents/openai.yaml": "f3f37dfe1ec6ce9bae7f7fb11168b850019908a0e9ddec25de92c77cf6d51aa3",
-            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
-          }
+            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+            "examples/pricing/prices.py": "cc0ed4e78ef98df109f30e92e12b5079b07eac85c602dfa5d1ad453ac995a1f8",
+            "examples/pricing/quote.py": "caa13ceb4d6d33c331a01e621639fbed046ebf4d73320f6b2863c521df898bdc",
+            "examples/pricing/test_quote.py": "57ae70de635ac71ee737979f4d5bec4aacefa6dd1a86e23ce6e5c0fea5527214"
+          },
+          "example": "examples/pricing/test_quote.py"
         },
         {
           "name": "build-python-api",
           "summary": "Спроектировать API, CRUD и запросы к БД",
           "path": "plugins/python/skills/build-python-api",
           "files": {
-            "SKILL.md": "93357585deab61e38723c44373c983f7827b3b1cc4ed0b10d19c8d2c53956a5d",
+            "SKILL.md": "e360c6c0a0e2d098e6e3d1fcea965ef53ef5dcb8a72a0f59de7301f8930dea3c",
             "agents/openai.yaml": "876b5d572227e5d3a753895910f86fc1b5dd346815fbcb8fce6fc329d23e4776",
-            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
-          }
+            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+            "examples/job_status.py": "83ba72ae4d63577ca340f2b68dd18a9e5dc5e4f13c0ea532d674a8a80ce67e75"
+          },
+          "example": "examples/job_status.py"
         },
         {
           "name": "orchestrate-python-work",
           "summary": "Организовать работу очереди, повторы и восстановление",
           "path": "plugins/python/skills/orchestrate-python-work",
           "files": {
-            "SKILL.md": "7f9413a3bcebccc40089dede81edf12ed84183e58160d97b695b7276cffe9aba",
+            "SKILL.md": "50f9401e81bc2ea03d055feb7d86c2fbc6129b838e30553898f84ae0d6bd0633",
             "agents/openai.yaml": "604c8db81857e88d10ebd2f3210772c33bb5b9e9083b7ca024144ccab5728961",
-            "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d"
-          }
+            "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+            "examples/attempts.py": "b754ddcb3d6de2030ba8938aba0b088b8e7850454985dac20714bd94db57e675"
+          },
+          "example": "examples/attempts.py"
         },
         {
           "name": "verify-python-code",
           "summary": "Подобрать тесты, границы моков, окружение и проверки CI",
           "path": "plugins/python/skills/verify-python-code",
           "files": {
-            "SKILL.md": "33fe19bfe5e5c2494b9b1c1bfb2d0302fc4af485532219e7ff07558123679b59",
+            "SKILL.md": "df36c5c97b584789dd987f8cbc62417c9c6968b671ff6b7941c251b09822d04a",
             "agents/openai.yaml": "a8dfd324b88cad482d0a75c604e0991a681e7fd1dcd8ccd396c7ef29167bb1fd",
-            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
-          }
+            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+            "examples/start_job.py": "d4fc027887647f9cc81c489bc2aebd9dddb538b182a61545a9754c8563ea38a4"
+          },
+          "example": "examples/start_job.py"
         }
       ]
     },
     {
       "name": "data-ai",
       "title": "Данные, ML и LLM",
+      "version": "0.2.0",
       "path": "plugins/data-ai",
       "skills": [
         {
@@ -97,36 +116,43 @@
           "summary": "Проверить смысл метрик, соединения и векторизацию",
           "path": "plugins/data-ai/skills/transform-tabular-data",
           "files": {
-            "SKILL.md": "477585c676288266e9c5497b56e4b98ed21943ccb72a0933c9ae75d9d02f39a6",
+            "SKILL.md": "67795c071e6024c022e2227fd768c74829ce69e883a7c07b1549c510fd7a6c6b",
             "agents/openai.yaml": "cfa9d6db7f94b60632b84cee604309f14131007f1b1b148c7c048d971807dc90",
-            "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
-          }
+            "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+            "examples/customer_share.py": "78d2933594d25a1bcc037d67ad9420fc71594365c5d4fa4d5b2052c64e4d0705"
+          },
+          "example": "examples/customer_share.py"
         },
         {
           "name": "build-ml-experiment",
           "summary": "Проверить разбиение данных, обучение и воспроизводимость",
           "path": "plugins/data-ai/skills/build-ml-experiment",
           "files": {
-            "SKILL.md": "4a94e0f8a93a1f7b7f99f1e786f2cc3ced57f7c06fbad0f53108997b5af29531",
+            "SKILL.md": "db591157585245627d632d773648174b33b29aedbd49c6f1bb5c1617141c0bfd",
             "agents/openai.yaml": "fd5a7ebbf6660d81fd980019402344686a3543db9b8693d8f13a79081dd4b6f2",
-            "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
-          }
+            "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+            "examples/grouped_oof.py": "f9cecc23d16501f4819e73b078fe8f21298cc2aafae5fd5f763c1ebd85118677"
+          },
+          "example": "examples/grouped_oof.py"
         },
         {
           "name": "build-llm-agent",
           "summary": "Спроектировать инструменты агента и проверить его ответы",
           "path": "plugins/data-ai/skills/build-llm-agent",
           "files": {
-            "SKILL.md": "1bab914ea0721c31925a1efe505b26631c602aa0afb55bd2abae5df3f5552c83",
+            "SKILL.md": "d0efd19817e64bfaaeb5b06b8a1c240f174ed6f143f78ce6e0eecb52e8e88d23",
             "agents/openai.yaml": "e5ebe59d934508a8a673488c738ba5be98d1f9abc1d23fe586b20d4e16f7ebe6",
-            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
-          }
+            "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+            "examples/price_evidence.py": "9a2f0a7500cfa85c517d99c2ce7f38d36d38a96def4c58e80a83f98854f0d6a3"
+          },
+          "example": "examples/price_evidence.py"
         }
       ]
     },
     {
       "name": "engineering-alt",
       "title": "Альтернативные процессы",
+      "version": "0.1.0",
       "path": "plugins/engineering-alt",
       "skills": [
         {

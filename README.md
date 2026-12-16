@@ -17,7 +17,18 @@ codex plugin add engineering@lev-skills
 codex plugin add python@lev-skills
 ```
 
-Другие пакеты устанавливаются по тому же шаблону. Например, `codex plugin add data-ai@lev-skills`. Обновить источник можно командой `codex plugin marketplace upgrade lev-skills`.
+Для ML и LLM выполни `codex plugin add data-ai@lev-skills`.
+
+#### Обновить установленные пакеты
+
+Если добавлял каталог через GitHub, выполни в терминале и открой новую сессию Codex.
+
+```bash
+codex plugin marketplace upgrade lev-skills
+codex plugin list --marketplace lev-skills
+```
+
+В выпуске `0.2.0` обновлены `engineering`, `python` и `data-ai`. Версия `engineering-alt` осталась `0.1.0`. Команда обновляет Git-источник. Если добавлял каталог по локальному пути, обнови саму рабочую копию и повтори `codex plugin add python@lev-skills` для нужного пакета. Вручную скопированные папки и `AGENTS.md` обновляются отдельно.
 
 ### Claude Code
 
@@ -35,6 +46,8 @@ npx skills add levkovalenko/my-skills --list
 npx skills add levkovalenko/my-skills --skill design-python-code -a codex
 npx skills add levkovalenko/my-skills --skill review-engineering-change -a opencode
 ```
+
+Если ставил через Skills CLI, обнови один скилл командой `npx skills update design-python-code` или все установленные из этого источника через `npx skills update --source levkovalenko/my-skills`.
 
 Для установки в профиль пользователя добавь `-g`. Для выбора всех скиллов одного клиента укажи `--skill '*'` и явный `-a`.
 
@@ -55,33 +68,33 @@ python install.py --all --dest ./export/skills --agents-dir ./export
 <a id="catalog"></a>
 ## Каталог
 
-Нажми на имя, чтобы открыть инструкцию. Для ручного переноса копируй всю папку скилла, включая `agents/`, `assets/` и `references/`, если она есть.
+Нажми на имя, чтобы открыть инструкцию. Для ручного переноса копируй всю папку скилла вместе с вложенными папками `agents/`, `assets/`, `examples/` и `references/`, когда они есть.
 
 <!-- catalog:start -->
 ### Инженерный процесс · `engineering`
 
-| Скилл | Задача |
-|---|---|
-| [`plan-engineering-change`](plugins/engineering/skills/plan-engineering-change/SKILL.md) | Выбрать архитектуру, спланировать миграцию и откат |
-| [`implement-engineering-change`](plugins/engineering/skills/implement-engineering-change/SKILL.md) | Исправить ошибку или реализовать фичу с проверкой |
-| [`review-engineering-change`](plugins/engineering/skills/review-engineering-change/SKILL.md) | Провести ревью и выделить блокирующие замечания |
+| Скилл | Задача | Пример |
+|---|---|---|
+| [`plan-engineering-change`](plugins/engineering/skills/plan-engineering-change/SKILL.md) | Выбрать архитектуру, спланировать миграцию и откат | [Граница отката миграции](plugins/engineering/skills/plan-engineering-change/examples/timeout_migration.py) |
+| [`implement-engineering-change`](plugins/engineering/skills/implement-engineering-change/SKILL.md) | Исправить ошибку или реализовать фичу с проверкой | [Таймаут дольше суток](plugins/engineering/skills/implement-engineering-change/examples/elapsed.py) |
+| [`review-engineering-change`](plugins/engineering/skills/review-engineering-change/SKILL.md) | Провести ревью и выделить блокирующие замечания | [Два JOIN и неверный COUNT](plugins/engineering/skills/review-engineering-change/examples/join_count.py) |
 
 ### Python и backend · `python`
 
-| Скилл | Задача |
-|---|---|
-| [`design-python-code`](plugins/python/skills/design-python-code/SKILL.md) | Упростить интерфейсы, типы и зависимости |
-| [`build-python-api`](plugins/python/skills/build-python-api/SKILL.md) | Спроектировать API, CRUD и запросы к БД |
-| [`orchestrate-python-work`](plugins/python/skills/orchestrate-python-work/SKILL.md) | Организовать работу очереди, повторы и восстановление |
-| [`verify-python-code`](plugins/python/skills/verify-python-code/SKILL.md) | Подобрать тесты, границы моков, окружение и проверки CI |
+| Скилл | Задача | Пример |
+|---|---|---|
+| [`design-python-code`](plugins/python/skills/design-python-code/SKILL.md) | Упростить интерфейсы, типы и зависимости | [Функция, Protocol и композиция](plugins/python/skills/design-python-code/examples/pricing/test_quote.py) |
+| [`build-python-api`](plugins/python/skills/build-python-api/SKILL.md) | Спроектировать API, CRUD и запросы к БД | [FastAPI и изоляция владельцев](plugins/python/skills/build-python-api/examples/job_status.py) |
+| [`orchestrate-python-work`](plugins/python/skills/orchestrate-python-work/SKILL.md) | Организовать работу очереди, повторы и восстановление | [Повтор и запоздавший воркер](plugins/python/skills/orchestrate-python-work/examples/attempts.py) |
+| [`verify-python-code`](plugins/python/skills/verify-python-code/SKILL.md) | Подобрать тесты, границы моков, окружение и проверки CI | [Граница подмены оркестратора](plugins/python/skills/verify-python-code/examples/start_job.py) |
 
 ### Данные, ML и LLM · `data-ai`
 
-| Скилл | Задача |
-|---|---|
-| [`transform-tabular-data`](plugins/data-ai/skills/transform-tabular-data/SKILL.md) | Проверить смысл метрик, соединения и векторизацию |
-| [`build-ml-experiment`](plugins/data-ai/skills/build-ml-experiment/SKILL.md) | Проверить разбиение данных, обучение и воспроизводимость |
-| [`build-llm-agent`](plugins/data-ai/skills/build-llm-agent/SKILL.md) | Спроектировать инструменты агента и проверить его ответы |
+| Скилл | Задача | Пример |
+|---|---|---|
+| [`transform-tabular-data`](plugins/data-ai/skills/transform-tabular-data/SKILL.md) | Проверить смысл метрик, соединения и векторизацию | [Доля клиентов по событиям](plugins/data-ai/skills/transform-tabular-data/examples/customer_share.py) |
+| [`build-ml-experiment`](plugins/data-ai/skills/build-ml-experiment/SKILL.md) | Проверить разбиение данных, обучение и воспроизводимость | [Утечка между фолдами](plugins/data-ai/skills/build-ml-experiment/examples/grouped_oof.py) |
+| [`build-llm-agent`](plugins/data-ai/skills/build-llm-agent/SKILL.md) | Спроектировать инструменты агента и проверить его ответы | [Проверка редакции и цены](plugins/data-ai/skills/build-llm-agent/examples/price_evidence.py) |
 
 ### Альтернативные процессы · `engineering-alt`
 
@@ -91,6 +104,20 @@ python install.py --all --dest ./export/skills --agents-dir ./export
 | [`implement-verified-change`](plugins/engineering-alt/skills/implement-verified-change/SKILL.md) | Воспроизвести проблему, внести правку и доказать результат |
 | [`review-change`](plugins/engineering-alt/skills/review-change/SKILL.md) | Проверить изменение по требованиям и наблюдаемому поведению |
 <!-- catalog:end -->
+
+## Как пользоваться примерами
+
+В десяти основных скиллах есть разбор задачи, типичная ошибка, условия применимости и ссылка на исполняемый пример. Каждый пример запускается из папки своего скилла. Данные синтетические. Внешние сервисы, ключи и доступ к рабочей БД не требуются.
+
+Начни с [расчёта цены](plugins/python/skills/design-python-code/SKILL.md). В нём отдельно показаны вычисление, чтение одной редакции прейскуранта и тест с меняющимся источником. Чтобы понять, когда запрос стоит вынести в репозиторий, посмотри [статус задания](plugins/python/skills/build-python-api/SKILL.md).
+
+Из корня репозитория запусти все примеры на Python 3.10+ с SQLite 3.35+ и uv. При первом запуске uv может потребоваться доступ к реестру пакетов.
+
+```bash
+python tools/check_examples.py --uv
+```
+
+Если FastAPI, httpx, pandas, NumPy, scikit-learn и Pydantic 2 уже установлены, используй `python tools/check_examples.py`. Скрипты с внешними зависимостями указывают их в заголовке. Для оценки того, как примеры влияют на решения агента, используй [контрольные задачи](evals/README.md).
 
 ## Пример задачи
 
@@ -102,7 +129,7 @@ python install.py --all --dest ./export/skills --agents-dir ./export
 
 - Исходники лежат в `plugins/<пакет>/skills/<имя>/`. Одна директория соответствует одному скиллу. У каждого пакета есть манифесты для Codex и Claude Code.
 - В [catalog.json](catalog.json) перечислены относительные пути и SHA-256 исходных файлов. Для воспроизводимой выгрузки зафиксируй ревизию и читай все пути из неё. Контрольные суммы помогают выявлять неполный экспорт.
-- После добавления папки внеси имя и краткое описание в `GROUPS` в [tools/catalog.py](tools/catalog.py). При выпуске новой версии обнови `VERSION`. Запусти сборку и проверки из корня.
+- После добавления папки внеси имя и краткое описание в `GROUPS` в [tools/catalog.py](tools/catalog.py). Добавь точку запуска в `EXAMPLES` для пакета с примерами. При выпуске обнови `VERSION` каталога и версии изменённых пакетов в `PLUGIN_VERSIONS`. Запусти сборку и проверки из корня.
 
 ```bash
 python tools/catalog.py

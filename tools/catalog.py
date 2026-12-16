@@ -8,7 +8,25 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "0.1.0"
+VERSION = "0.2.0"
+PLUGIN_VERSIONS = {
+    "engineering": "0.2.0",
+    "python": "0.2.0",
+    "data-ai": "0.2.0",
+    "engineering-alt": "0.1.0",
+}
+EXAMPLES = {
+    "plan-engineering-change": ("timeout_migration.py", "Граница отката миграции"),
+    "implement-engineering-change": ("elapsed.py", "Таймаут дольше суток"),
+    "review-engineering-change": ("join_count.py", "Два JOIN и неверный COUNT"),
+    "design-python-code": ("pricing/test_quote.py", "Функция, Protocol и композиция"),
+    "build-python-api": ("job_status.py", "FastAPI и изоляция владельцев"),
+    "orchestrate-python-work": ("attempts.py", "Повтор и запоздавший воркер"),
+    "verify-python-code": ("start_job.py", "Граница подмены оркестратора"),
+    "transform-tabular-data": ("customer_share.py", "Доля клиентов по событиям"),
+    "build-ml-experiment": ("grouped_oof.py", "Утечка между фолдами"),
+    "build-llm-agent": ("price_evidence.py", "Проверка редакции и цены"),
+}
 OWNER = "levkovalenko"
 URL = f"https://github.com/{OWNER}/my-skills"
 MARKET = "lev-skills"
@@ -59,7 +77,7 @@ def collect(folder: Path) -> dict[str, str]:
     for path in sorted(folder.rglob("*")):
         if path.is_symlink():
             raise ValueError(f"Unexpected symlink: {path}")
-        if path.is_file():
+        if path.is_file() and "__pycache__" not in path.relative_to(folder).parts:
             files[path.relative_to(folder).as_posix()] = hashlib.sha256(path.read_bytes()).hexdigest()
     header = (folder / "SKILL.md").read_text(encoding="utf-8").split("---\n", 2)
     if len(header) != 3 or header[0] or f"name: {folder.name}" not in header[1].splitlines():
@@ -86,7 +104,10 @@ def generate() -> dict[Path, str]:
         source = f"./plugins/{group}"
         base = Path(source)
         containers.append(f"{source}/skills")
-        common = {"name": group, "version": VERSION, "description": desc, "author": author, "homepage": URL}
+        common = {
+            "name": group, "version": PLUGIN_VERSIONS[group],
+            "description": desc, "author": author, "homepage": URL,
+        }
         add(base / ".claude-plugin/plugin.json", common)
         add(base / ".codex-plugin/plugin.json", {
             **common, "skills": "./skills/",
@@ -99,16 +120,33 @@ def generate() -> dict[Path, str]:
             "category": "Developer Tools",
         })
         claude["plugins"].append({"name": group, "source": source, "description": desc})
-        plugin = {"name": group, "title": title, "path": base.as_posix(), "skills": []}
-        rows.extend([f"### {title} · `{group}`", "", "| Скилл | Задача |", "|---|---|"])
+        plugin = {
+            "name": group, "title": title, "version": common["version"],
+            "path": base.as_posix(), "skills": [],
+        }
+        with_examples = any(name in EXAMPLES for name in members)
+        header = "| Скилл | Задача | Пример |" if with_examples else "| Скилл | Задача |"
+        separator = "|---|---|---|" if with_examples else "|---|---|"
+        rows.extend([f"### {title} · `{group}`", "", header, separator])
         for name, summary in members.items():
             if name in names or name in GROUPS or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", name):
                 raise ValueError(f"Invalid or duplicate name: {name}")
             names.add(name)
             folder = base / "skills" / name
-            plugin["skills"].append({"name": name, "summary": summary, "path": folder.as_posix(),
-                                     "files": collect(ROOT / folder)})
-            rows.append(f"| [`{name}`]({folder.as_posix()}/SKILL.md) | {summary} |")
+            skill = {
+                "name": name, "summary": summary, "path": folder.as_posix(),
+                "files": collect(ROOT / folder),
+            }
+            row = f"| [`{name}`]({folder.as_posix()}/SKILL.md) | {summary} |"
+            if with_examples:
+                filename, caption = EXAMPLES[name]
+                example = f"examples/{filename}"
+                if example not in skill["files"]:
+                    raise ValueError(f"Missing example in {folder}: {example}")
+                skill["example"] = example
+                row += f" [{caption}]({folder.as_posix()}/{example}) |"
+            plugin["skills"].append(skill)
+            rows.append(row)
         catalog["plugins"].append(plugin)
         rows.append("")
     expected = {

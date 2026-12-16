@@ -34,7 +34,7 @@ def read_catalog() -> tuple[dict[str, list[str]], dict[str, Path]]:
             for file in directory.rglob("*"):
                 if file.is_symlink():
                     raise ValueError(f"Unexpected link: {file}")
-                if file.is_file():
+                if file.is_file() and "__pycache__" not in file.relative_to(directory).parts:
                     actual[file.relative_to(directory).as_posix()] = hashlib.sha256(file.read_bytes()).hexdigest()
             if "SKILL.md" not in actual or actual != skill["files"]:
                 raise ValueError(f"Incomplete or changed files for {name}. Check the archive or regenerate the catalog.")
@@ -55,7 +55,7 @@ def copy_selected(copies: list[tuple[Path, Path]], dry_run: bool) -> None:
                 print(f"Unchanged: {target}")
                 continue
             if source.is_dir() and target.is_dir():
-                files = list(source.rglob("*"))
+                files = [f for f in source.rglob("*") if "__pycache__" not in f.relative_to(source).parts]
                 if not any(f.is_symlink() for f in target.rglob("*")) and all(
                     (target / f.relative_to(source)).is_file()
                     and (target / f.relative_to(source)).read_bytes() == f.read_bytes()
@@ -73,7 +73,9 @@ def copy_selected(copies: list[tuple[Path, Path]], dry_run: bool) -> None:
         target.parent.mkdir(parents=True, exist_ok=True)
         if source.is_dir():
             with tempfile.TemporaryDirectory(dir=target.parent) as temp:
-                staged = shutil.copytree(source, Path(temp) / source.name)
+                staged = shutil.copytree(
+                    source, Path(temp) / source.name, ignore=shutil.ignore_patterns("__pycache__")
+                )
                 staged.rename(target)
         else:
             with target.open("xb") as stream:
